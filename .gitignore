@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+data/heart.csv
+data/diabetes.csv
+data/kidney.csv
+data/liver.csv
+MedInsight_educational_report.pdf
